@@ -1,0 +1,1125 @@
+{
+  "2609.22753": {
+    "id": "2609.22753",
+    "title": "Replacing Large Language Models with Jev Decision Models for Low-Latency Edge Service Orchestration",
+    "authors": [
+      "Delong Li",
+      "Xu Wang",
+      "Haochen Gong",
+      "Rui Lang",
+      "Guangsheng Yu"
+    ],
+    "published": "2026-09-19",
+    "updated": "2026-09-26",
+    "abs_url": "https://arxiv.org/abs/2609.22753"
+  },
+  "2609.24395": {
+    "id": "2609.24395",
+    "title": "JEVQA - Video Quality from Metadata, Bitstream, and Pixel Features with a General-Purpose Decision Model",
+    "authors": [
+      "Werner Robitza"
+    ],
+    "published": "2026-09-21",
+    "updated": "2026-09-21",
+    "abs_url": "https://arxiv.org/abs/2609.24395"
+  },
+  "2609.25845": {
+    "id": "2609.25845",
+    "title": "Visual Jev: Accurate and Efficient Decisions from Shared Visual Context",
+    "authors": [
+      "Guanxu Yu",
+      "Yuhang Yao"
+    ],
+    "published": "2026-09-22",
+    "updated": "2026-11-18",
+    "abs_url": "https://arxiv.org/abs/2609.25845"
+  },
+  "2609.26550": {
+    "id": "2609.26550",
+    "title": "JEV-as-a-Judge: Accept When Confident, Escalate When Unsure",
+    "authors": [
+      "Yubo Li",
+      "Yidi Miao",
+      "Ramayya Krishnan",
+      "Rema Padman"
+    ],
+    "published": "2026-09-22",
+    "updated": "2026-10-29",
+    "abs_url": "https://arxiv.org/abs/2609.26550"
+  },
+  "2609.27607": {
+    "id": "2609.27607",
+    "title": "Can Jev Judge Radiology Reports? Evaluating a System One Model for Clinical Factuality",
+    "authors": [
+      "Jiaju Huang",
+      "Hao Yang",
+      "Xinyu Ma",
+      "Xinglong Liang",
+      "Kunyan Cai",
+      "Junqiang Ma",
+      "Shaobin Chen",
+      "Yue Sun",
+      "Tao Tan"
+    ],
+    "published": "2026-09-23",
+    "updated": "2026-09-23",
+    "abs_url": "https://arxiv.org/abs/2609.27607"
+  },
+  "2609.29283": {
+    "id": "2609.29283",
+    "title": "From Text Decisions to Pixels: An Study of Jev-Style Visual Choice Model",
+    "authors": [
+      "Xunlan Zhou",
+      "Xianliang Yang",
+      "Li Zhao"
+    ],
+    "published": "2026-09-24",
+    "updated": "2026-09-24",
+    "abs_url": "https://arxiv.org/abs/2609.29283"
+  },
+  "2609.30216": {
+    "id": "2609.30216",
+    "title": "Jev in the Wild: A Data-Driven Analysis of the Jev Model's Functionality, Applications and Ecosystem",
+    "authors": [
+      "Guoming Ling",
+      "Muen Xue",
+      "Zijian Ye"
+    ],
+    "published": "2026-09-24",
+    "updated": "2026-09-24",
+    "abs_url": "https://arxiv.org/abs/2609.30216"
+  },
+  "2609.32160": {
+    "id": "2609.32160",
+    "title": "Typed Decision Models: An Early Evidence Audit and Evaluation Checklist",
+    "authors": [
+      "Lijuan Tang",
+      "Yuemeng Zheng"
+    ],
+    "published": "2026-09-26",
+    "updated": "2026-09-26",
+    "abs_url": "https://arxiv.org/abs/2609.32160"
+  },
+  "2609.34180": {
+    "id": "2609.34180",
+    "title": "Decision Readouts for Text-Mediated Video Anomaly Detection: An Exploratory Evaluation of Jev and Qwen",
+    "authors": [
+      "Xukui Qin",
+      "Youting Wang",
+      "Xinjie He",
+      "Ziyang Luo",
+      "Runxiong Wu",
+      "Yan-Syuan Chen",
+      "Zhongyao Chu"
+    ],
+    "published": "2026-09-28",
+    "updated": "2026-09-28",
+    "abs_url": "https://arxiv.org/abs/2609.34180"
+  },
+  "2609.34969": {
+    "id": "2609.34969",
+    "title": "NavJev: Efficient Vision-Language Navigation via Action-Centric Visual Compression and Discriminative Action-Semantic Memory",
+    "authors": [
+      "Kai Sheng",
+      "Liuyi Wang",
+      "Jinlong Li",
+      "Haojie Dai",
+      "Chengju Liu",
+      "Qijun Chen"
+    ],
+    "published": "2026-09-28",
+    "updated": "2026-09-28",
+    "abs_url": "https://arxiv.org/abs/2609.34969"
+  },
+  "2610.00381": {
+    "id": "2610.00381",
+    "title": "OmniMed-Jev: Calibrating LVLM Confidence for Trustworthy Medical Multimodal Decisions via System One",
+    "authors": [
+      "Luyao Tang",
+      "Cheng Chen"
+    ],
+    "published": "2026-09-30",
+    "updated": "2026-09-30",
+    "abs_url": "https://arxiv.org/abs/2610.00381"
+  },
+  "2610.01006": {
+    "id": "2610.01006",
+    "title": "Beyond Answer Confidence: A Controlled Audit of Self-Knowledge in a Black-Box Decision Model",
+    "authors": [
+      "Sharath M Shankaranarayana",
+      "Davor Runje",
+      "Jan Jannink"
+    ],
+    "published": "2026-10-01",
+    "updated": "2026-10-01",
+    "abs_url": "https://arxiv.org/abs/2610.01006"
+  },
+  "2610.01231": {
+    "id": "2610.01231",
+    "title": "Judgement in the Age of Jev: From Evaluation Scarcity to Evaluation Abundance",
+    "authors": [
+      "Richard Hill"
+    ],
+    "published": "2026-10-01",
+    "updated": "2026-10-01",
+    "abs_url": "https://arxiv.org/abs/2610.01231"
+  },
+  "2610.02076": {
+    "id": "2610.02076",
+    "title": "LLM-as-Jev: LLMs Are Already Jev-Style Decision Models -- When and How to Fine-Tune Them",
+    "authors": [
+      "Yinheng Li",
+      "Justin Wagle"
+    ],
+    "published": "2026-10-01",
+    "updated": "2026-10-13",
+    "abs_url": "https://arxiv.org/abs/2610.02076"
+  },
+  "2610.06425": {
+    "id": "2610.06425",
+    "title": "SoK: Semantic Decision Engines in Network Control Loops",
+    "authors": [
+      "Delong Li",
+      "Chen Li",
+      "Xu Wang",
+      "Haochen Gong",
+      "Rui Lang",
+      "Guangsheng Yu"
+    ],
+    "published": "2026-10-05",
+    "updated": "2026-10-05",
+    "abs_url": "https://arxiv.org/abs/2610.06425"
+  },
+  "2610.09328": {
+    "id": "2610.09328",
+    "title": "Visual Jev Rewards: Reference-Bound Verification for Multi-Subject Image Generation",
+    "authors": [
+      "Baoteng Li",
+      "Wenzhuo Wu",
+      "Kongming Liang",
+      "Zhanyu Ma"
+    ],
+    "published": "2026-10-07",
+    "updated": "2026-10-07",
+    "abs_url": "https://arxiv.org/abs/2610.09328"
+  },
+  "2610.11316": {
+    "id": "2610.11316",
+    "title": "MetaEncoder: Exploring the Limit of Bi-Encoders for Multimodal System One Decision Making with Natural Language Interface",
+    "authors": [
+      "Jianpeng Cheng",
+      "Guangyu Sun",
+      "Aashu Singh",
+      "Benyu Zhang",
+      "Haixing Dai",
+      "Hossein Mansour",
+      "Jiangfan Zhang",
+      "Shlok Kumar Mishra",
+      "Wei Sun",
+      "Xuanming Cui",
+      "Yanli Liu",
+      "Qi Guo",
+      "Max Xiangjun Fan",
+      "Jun Xiao"
+    ],
+    "published": "2026-10-08",
+    "updated": "2026-11-06",
+    "abs_url": "https://arxiv.org/abs/2610.11316"
+  },
+  "2610.11379": {
+    "id": "2610.11379",
+    "title": "FastJEV: Understanding Redundancy for Compact JEV Inference",
+    "authors": [
+      "Jie Ma",
+      "Jie Gao",
+      "Yihang Liu",
+      "Zhike Qiu",
+      "Junle Li",
+      "Chongyi Zhuang",
+      "Jiayi Ji",
+      "Xiaoshuai Sun"
+    ],
+    "published": "2026-10-08",
+    "updated": "2026-10-08",
+    "abs_url": "https://arxiv.org/abs/2610.11379"
+  },
+  "2610.13675": {
+    "id": "2610.13675",
+    "title": "Can Multimodal Decision Models Classify Breast Ultrasound Images? Benchmarking CLEF and CLEF-Flash Across Prompts and Datasets",
+    "authors": [
+      "Tran Cao Minh",
+      "Hai Tran",
+      "Ha Minh Tan"
+    ],
+    "published": "2026-10-09",
+    "updated": "2026-10-09",
+    "abs_url": "https://arxiv.org/abs/2610.13675"
+  },
+  "2610.15742": {
+    "id": "2610.15742",
+    "title": "RSAJEV: Training-Free Abstaining Prototype Memory for Eliminating Silent Hallucination in JEV-Based Remote Sensing Classification",
+    "authors": [
+      "Man Chen",
+      "Antai Chen",
+      "Shuai Xu",
+      "Chengjie Gu",
+      "Huaping Zhou",
+      "Kelei Sun",
+      "Tao Wu",
+      "Yongjie Huang"
+    ],
+    "published": "2026-10-11",
+    "updated": "2026-10-11",
+    "abs_url": "https://arxiv.org/abs/2610.15742"
+  },
+  "2610.18615": {
+    "id": "2610.18615",
+    "title": "VideoJev: System One Model for Video Understanding and Interaction",
+    "authors": [
+      "Yuhan Zhu",
+      "Xiangyu Zeng",
+      "Qingyi Si",
+      "Chenxu Yang",
+      "Yifei Li",
+      "Luozheng Qin",
+      "Junhao Zhou",
+      "Dingyu Yao",
+      "Jun Zhang",
+      "Chuanyu Qin",
+      "Zhiqiu Zhang",
+      "Yuandong Yang",
+      "Yuqi Xu",
+      "Tianyu Zhang",
+      "Hongcheng Guo",
+      "Jiaqi Wang",
+      "Nan Duan",
+      "Limin Wang"
+    ],
+    "published": "2026-10-13",
+    "updated": "2026-10-13",
+    "abs_url": "https://arxiv.org/abs/2610.18615"
+  },
+  "2610.19118": {
+    "id": "2610.19118",
+    "title": "DecisionRobust: Benchmarking Robustness for JEV Style Decision Models Across Text and Vision",
+    "authors": [
+      "Yifan Lan",
+      "Zhongye Liu",
+      "Yurui Chang",
+      "Hanyu Wang",
+      "Yongkang Du",
+      "Lu Lin",
+      "Jinghui Chen"
+    ],
+    "published": "2026-10-13",
+    "updated": "2026-10-13",
+    "abs_url": "https://arxiv.org/abs/2610.19118"
+  },
+  "2610.19619": {
+    "id": "2610.19619",
+    "title": "Are AI Decision Models Biased? A Case Study of Jev",
+    "authors": [
+      "Ilaria Imperatrice",
+      "Taisia Kameneva",
+      "Adam Eric Greenberg",
+      "Alessandro Romano"
+    ],
+    "published": "2026-10-14",
+    "updated": "2026-10-14",
+    "abs_url": "https://arxiv.org/abs/2610.19619"
+  },
+  "2610.19811": {
+    "id": "2610.19811",
+    "title": "Calibration and Risk-Budgeted Decisions with System One Models",
+    "authors": [
+      "Soundouss Messoudi",
+      "Youness Mansar"
+    ],
+    "published": "2026-10-14",
+    "updated": "2026-10-14",
+    "abs_url": "https://arxiv.org/abs/2610.19811"
+  },
+  "2610.22131": {
+    "id": "2610.22131",
+    "title": "Intern-Decision: Efficient Multimodal Decision Making with Autoregressive Masked Language Modeling",
+    "authors": [
+      "Tong Zhu",
+      "Zhe Xu",
+      "Zefeng He",
+      "Yunkai Chai",
+      "Xuyang Hu",
+      "Dehong Zheng",
+      "Yun Luo",
+      "Yafu Li",
+      "Qi Zhang",
+      "Yu Cheng"
+    ],
+    "published": "2026-10-15",
+    "updated": "2026-10-15",
+    "abs_url": "https://arxiv.org/abs/2610.22131"
+  },
+  "2610.22276": {
+    "id": "2610.22276",
+    "title": "MJev-Spatial: System One Spatial Intelligence via Native Attention Matching",
+    "authors": [
+      "Luozheng Qin",
+      "Yuhan Zhu",
+      "Changhai Zhou",
+      "Qian Qiao",
+      "Jun Gao",
+      "Yuhua Zhou",
+      "Harry Zhang",
+      "Xiangyu Zeng",
+      "Yuxuan Liu",
+      "Yuxin Lu",
+      "Kaijie Chen",
+      "Andrew Chen",
+      "Pony Ma"
+    ],
+    "published": "2026-10-15",
+    "updated": "2026-10-26",
+    "abs_url": "https://arxiv.org/abs/2610.22276"
+  },
+  "2610.25553": {
+    "id": "2610.25553",
+    "title": "Narrow Decision Models: A System-1 Architecture for Calibrated, Typed Decisions",
+    "authors": [
+      "Carlos André Antunes",
+      "Aldry Albuquerque",
+      "Gabriel de Melo Schmith",
+      "Natã Batista",
+      "Pedro Oziel Escobar da Silva",
+      "Stefano Benko Rossi",
+      "Lingrid Dietrich Lorenz da Silva",
+      "Flávia Cristina da Costa",
+      "Thiago Bertotto",
+      "Luis Fernando Fausto"
+    ],
+    "published": "2026-10-18",
+    "updated": "2026-10-18",
+    "abs_url": "https://arxiv.org/abs/2610.25553"
+  },
+  "2610.25784": {
+    "id": "2610.25784",
+    "title": "UniJev: Separating Accuracy from Calibration in Trimodal System One Decision Models",
+    "authors": [
+      "Jianing Wang",
+      "Youwen Jian",
+      "Derong Wang",
+      "Jinyang Yu",
+      "Qingyi Si",
+      "Chuanyu Qin",
+      "Yanghua Xiao",
+      "Hongcheng Guo"
+    ],
+    "published": "2026-10-19",
+    "updated": "2026-10-19",
+    "abs_url": "https://arxiv.org/abs/2610.25784"
+  },
+  "2610.28435": {
+    "id": "2610.28435",
+    "title": "Multimodal Reranking Is a System One Decision",
+    "authors": [
+      "Zhuchenyang Liu",
+      "Yao Zhang",
+      "Yu Xiao"
+    ],
+    "published": "2026-10-20",
+    "updated": "2026-10-20",
+    "abs_url": "https://arxiv.org/abs/2610.28435"
+  },
+  "2610.30947": {
+    "id": "2610.30947",
+    "title": "RetiJev: Fast and Source-Grounded Ophthalmic Decision Models",
+    "authors": [
+      "Bo Liu",
+      "Lianyu Wang",
+      "Meng Wang",
+      "Ching-Yu Cheng",
+      "Huazhu Fu"
+    ],
+    "published": "2026-10-22",
+    "updated": "2026-10-22",
+    "abs_url": "https://arxiv.org/abs/2610.30947"
+  },
+  "2610.31521": {
+    "id": "2610.31521",
+    "title": "Jev-DLC: Decision-Level Continual Learning from Typed Feedback",
+    "authors": [
+      "Yangyang Feng",
+      "Jianle Gan",
+      "Zhuoyan Feng",
+      "Chengwei Qin"
+    ],
+    "published": "2026-10-22",
+    "updated": "2026-10-22",
+    "abs_url": "https://arxiv.org/abs/2610.31521"
+  },
+  "2610.32318": {
+    "id": "2610.32318",
+    "title": "System One models Are Not Better Rerankers",
+    "authors": [
+      "Michael Dinzinger",
+      "Kanishka Ghosh Dastidar",
+      "Michael Granitzer"
+    ],
+    "published": "2026-10-23",
+    "updated": "2026-10-23",
+    "abs_url": "https://arxiv.org/abs/2610.32318"
+  },
+  "2610.32478": {
+    "id": "2610.32478",
+    "title": "PathJev: Decision-Native Vision-Language Modelling for Histopathology",
+    "authors": [
+      "Cristian Tommasino",
+      "Antonio M. Rinaldi"
+    ],
+    "published": "2026-10-23",
+    "updated": "2026-10-23",
+    "abs_url": "https://arxiv.org/abs/2610.32478"
+  },
+  "2610.33410": {
+    "id": "2610.33410",
+    "title": "Benchmarking System One Models for Time-Series Decision Making: A Case Study of Jev",
+    "authors": [
+      "Jianye Wang",
+      "Kexin Zhang",
+      "Jiayin Xiong",
+      "Hao Xue"
+    ],
+    "published": "2026-10-24",
+    "updated": "2026-10-24",
+    "abs_url": "https://arxiv.org/abs/2610.33410"
+  },
+  "2610.33702": {
+    "id": "2610.33702",
+    "title": "Seeing the Options: What Should a Visual Candidate See?",
+    "authors": [
+      "Fengxin Li"
+    ],
+    "published": "2026-10-24",
+    "updated": "2026-11-02",
+    "abs_url": "https://arxiv.org/abs/2610.33702"
+  },
+  "2610.33718": {
+    "id": "2610.33718",
+    "title": "RoboJev: An Open Vision-Language Judge for Robot Success Detection",
+    "authors": [
+      "Josef Liyanjun Chen"
+    ],
+    "published": "2026-10-24",
+    "updated": "2026-10-24",
+    "abs_url": "https://arxiv.org/abs/2610.33718"
+  },
+  "2610.34329": {
+    "id": "2610.34329",
+    "title": "SHIFT-JEV: Certified Abstention and Gain-Gated Continual Adaptation for LLM-Based Decision Models under Distribution Shift",
+    "authors": [
+      "Muhammad Atif Saeed",
+      "Azka Atiq",
+      "Adarsh Kumar",
+      "Akhtar Jamil",
+      "Uzair Iqbal",
+      "Roland Aydin"
+    ],
+    "published": "2026-10-25",
+    "updated": "2026-10-25",
+    "abs_url": "https://arxiv.org/abs/2610.34329"
+  },
+  "2610.35010": {
+    "id": "2610.35010",
+    "title": "JevVLA: Jev-Inspired Energy-Based Adaptation for Vision-Language-Action Policies",
+    "authors": [
+      "Wei Wang",
+      "Wenqiao Zhang",
+      "Zheqi Lv",
+      "Zheng Dong",
+      "Yingjie Niu",
+      "Jiaqi Zhu",
+      "Jun Xiao",
+      "Chao Li",
+      "Yueting Zhuang"
+    ],
+    "published": "2026-10-26",
+    "updated": "2026-10-26",
+    "abs_url": "https://arxiv.org/abs/2610.35010"
+  },
+  "2610.35826": {
+    "id": "2610.35826",
+    "title": "Understanding Jev-Style System One Models: Does Structure Reduce Selection Bias?",
+    "authors": [
+      "Mingyang Song",
+      "Mao Zheng",
+      "Zhiyuan Ma",
+      "Xinpeng Zhou"
+    ],
+    "published": "2026-10-26",
+    "updated": "2026-10-29",
+    "abs_url": "https://arxiv.org/abs/2610.35826"
+  },
+  "2610.36006": {
+    "id": "2610.36006",
+    "title": "MedJev: Evaluating Zero-Shot System-One Decision Making in Medicine",
+    "authors": [
+      "Simon A. Lee",
+      "Jiahang Sha",
+      "Moonseong Jeong",
+      "Yunbei Pan",
+      "Jeffrey N. Chiang"
+    ],
+    "published": "2026-10-26",
+    "updated": "2026-10-26",
+    "abs_url": "https://arxiv.org/abs/2610.36006"
+  },
+  "2610.36311": {
+    "id": "2610.36311",
+    "title": "Confidence Is Not a Promise: A Reference Audit of Typed Decision Models",
+    "authors": [
+      "Pedro Carvalho Brom",
+      "Li Weigang"
+    ],
+    "published": "2026-10-26",
+    "updated": "2026-12-02",
+    "abs_url": "https://arxiv.org/abs/2610.36311"
+  },
+  "2610.38623": {
+    "id": "2610.38623",
+    "title": "Cross-Primitive Consistency in Jev",
+    "authors": [
+      "Xu Liu",
+      "Guikun Chen",
+      "Kanzhi Wu",
+      "Wenguan Wang"
+    ],
+    "published": "2026-10-28",
+    "updated": "2026-10-28",
+    "abs_url": "https://arxiv.org/abs/2610.38623"
+  },
+  "2610.38895": {
+    "id": "2610.38895",
+    "title": "FlipJev: Fast Black-Box Red Teaming Finds Universal Adversarial Suffixes for Typed Decision Models",
+    "authors": [
+      "Xiaogeng Liu",
+      "Xinyan Wang",
+      "Chaowei Xiao"
+    ],
+    "published": "2026-10-28",
+    "updated": "2026-10-28",
+    "abs_url": "https://arxiv.org/abs/2610.38895"
+  },
+  "2610.39747": {
+    "id": "2610.39747",
+    "title": "When the Top Answer Decides: Gender Bias in Decision Models",
+    "authors": [
+      "Yeb Havinga"
+    ],
+    "published": "2026-10-29",
+    "updated": "2026-10-29",
+    "abs_url": "https://arxiv.org/abs/2610.39747"
+  },
+  "2610.40327": {
+    "id": "2610.40327",
+    "title": "Radiology Guideline-derived Decision Graph for Efficient Clinical Decision Support",
+    "authors": [
+      "Xuewen Zhou",
+      "Zhen Chen"
+    ],
+    "published": "2026-10-29",
+    "updated": "2026-10-29",
+    "abs_url": "https://arxiv.org/abs/2610.40327"
+  },
+  "2610.40752": {
+    "id": "2610.40752",
+    "title": "PathoJev: Efficient Pathology Decisions from Shared Visual Context",
+    "authors": [
+      "Chengyang Zhang",
+      "Wenchuan Zhang",
+      "Bo Li",
+      "Xinyu Liu",
+      "Jiaming Yang",
+      "Mengran Li",
+      "Jie Chen",
+      "Wei Ju",
+      "Yuhao Yi",
+      "Hong Bu",
+      "Jiancheng Lv"
+    ],
+    "published": "2026-10-29",
+    "updated": "2026-10-29",
+    "abs_url": "https://arxiv.org/abs/2610.40752"
+  },
+  "2610.41199": {
+    "id": "2610.41199",
+    "title": "Beyond CLIP: Calibrated (Few-Shot) Defect Detection With System One Decision Models",
+    "authors": [
+      "Fadel M. Megahed",
+      "Ying-Ju Chen"
+    ],
+    "published": "2026-10-30",
+    "updated": "2026-10-30",
+    "abs_url": "https://arxiv.org/abs/2610.41199"
+  },
+  "2611.02654": {
+    "id": "2611.02654",
+    "title": "VerdictAD: Few-Shot Anomaly Detection via Decision-Guided Refinement",
+    "authors": [
+      "Shangquan Sun",
+      "Wenjun Luo",
+      "Yuanzhi Wang",
+      "Ruiqi Li",
+      "Ruoyu Chen",
+      "Jiachen Liu",
+      "Shijian Lu"
+    ],
+    "published": "2026-11-02",
+    "updated": "2026-11-02",
+    "abs_url": "https://arxiv.org/abs/2611.02654"
+  },
+  "2611.03360": {
+    "id": "2611.03360",
+    "title": "Every Pixel Is an Option: A System One Model for Medical Ultrasound Biometry",
+    "authors": [
+      "Moein Heidari",
+      "Junbo Rao",
+      "Yudan Chen",
+      "Yasamin Medghalchi",
+      "River Jiang",
+      "Wenjin Chen",
+      "David J. Foran",
+      "Jasmine Grewal",
+      "Ilker Hacihaliloglu"
+    ],
+    "published": "2026-11-02",
+    "updated": "2026-11-02",
+    "abs_url": "https://arxiv.org/abs/2611.03360"
+  },
+  "2611.03371": {
+    "id": "2611.03371",
+    "title": "EO-Jev: Decision Model for Earth Observation",
+    "authors": [
+      "Mohamed Atef Abouelhadid",
+      "Diaa Addeen Abuhani",
+      "Muhammad Akhtar Munir",
+      "Fahad Shahbaz Khan",
+      "Salman Khan"
+    ],
+    "published": "2026-11-02",
+    "updated": "2026-11-02",
+    "abs_url": "https://arxiv.org/abs/2611.03371"
+  },
+  "2611.08845": {
+    "id": "2611.08845",
+    "title": "Jev as an LLM Safety Guardrail: An Empirical Study of Input Filtering, Selective Output Review, and Over-Refusal",
+    "authors": [
+      "Olivia Cognetti",
+      "Bhaskar Krishnamachari"
+    ],
+    "published": "2026-11-06",
+    "updated": "2026-11-06",
+    "abs_url": "https://arxiv.org/abs/2611.08845"
+  },
+  "2611.08879": {
+    "id": "2611.08879",
+    "title": "GeoJeV: Unified Spatial Probability for Training-Free Efficient Evidence Acquisition in Ultra-High-Resolution Remote Sensing",
+    "authors": [
+      "Xinyi Niu",
+      "Lingfeng Chen",
+      "Jiehua Zhang",
+      "Panhe Hu",
+      "Li Liu",
+      "Zhen Liu",
+      "Yongxiang Liu"
+    ],
+    "published": "2026-11-06",
+    "updated": "2026-11-17",
+    "abs_url": "https://arxiv.org/abs/2611.08879"
+  },
+  "2611.11359": {
+    "id": "2611.11359",
+    "title": "NuJEV: Structured Visual Judgments for Consistent Nuclei Quantification",
+    "authors": [
+      "Yonghuang Wu",
+      "Pengfei Wang",
+      "Zhenyang Liang",
+      "Yize Ma",
+      "Pengfei Song",
+      "Guoqing Wu",
+      "Jinhua Yu"
+    ],
+    "published": "2026-11-08",
+    "updated": "2026-11-08",
+    "abs_url": "https://arxiv.org/abs/2611.11359"
+  },
+  "2611.12521": {
+    "id": "2611.12521",
+    "title": "Can the Confidence and Decisions of System 1 Models Be Trusted? An Explainability and Perturbation Audit of Jev-Style Decision Models",
+    "authors": [
+      "Julien Delaunay"
+    ],
+    "published": "2026-11-09",
+    "updated": "2026-11-30",
+    "abs_url": "https://arxiv.org/abs/2611.12521"
+  },
+  "2611.18655": {
+    "id": "2611.18655",
+    "title": "Beveridge: Open Weight System One Decision Models with Calibrated Probabilities",
+    "authors": [
+      "Sathiskumar Jothi"
+    ],
+    "published": "2026-10-17",
+    "updated": "2026-10-17",
+    "abs_url": "https://arxiv.org/abs/2611.18655"
+  },
+  "2611.20992": {
+    "id": "2611.20992",
+    "title": "MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding",
+    "authors": [
+      "Fan Zhang",
+      "Hao Wu",
+      "Jinyang Wu",
+      "Hongyu Qu",
+      "Zheng Lian",
+      "Dongfu Yin",
+      "Qingsong Wen",
+      "Pheng-Ann Heng"
+    ],
+    "published": "2026-11-16",
+    "updated": "2026-11-16",
+    "abs_url": "https://arxiv.org/abs/2611.20992"
+  },
+  "2611.21604": {
+    "id": "2611.21604",
+    "title": "FaceJev: Direct Visual Decisions for Face Forgery Detection",
+    "authors": [
+      "Siran Peng",
+      "Tianshuo Zhang",
+      "Yibo Xue",
+      "Ajian Liu",
+      "Haoyuan Zhang",
+      "Weisong Zhao",
+      "Shuhuan Chen",
+      "Xiangyu Zhu",
+      "Zhen Lei"
+    ],
+    "published": "2026-11-16",
+    "updated": "2026-11-16",
+    "abs_url": "https://arxiv.org/abs/2611.21604"
+  },
+  "2611.22879": {
+    "id": "2611.22879",
+    "title": "SlideJev: Order-Stable and Tissue-Grounded Jev Decisions for Whole-Slide Pathology",
+    "authors": [
+      "Lei Wu",
+      "Jiashuai Liu",
+      "Di Zhang",
+      "Chunze Yang",
+      "Jiusong Ge",
+      "Junbo Lu",
+      "Yongqi Liang",
+      "Wenjie Zhao",
+      "Ni Zhang",
+      "Chen Li",
+      "Zeyu Gao",
+      "Qidong Liu"
+    ],
+    "published": "2026-11-17",
+    "updated": "2026-11-17",
+    "abs_url": "https://arxiv.org/abs/2611.22879"
+  },
+  "2611.25435": {
+    "id": "2611.25435",
+    "title": "VisualJevBench: A Benchmark and Black-Box Attacks for Visual Typed Decision Models",
+    "authors": [
+      "Li Zeng",
+      "Yeqi Zeng",
+      "Hengkai Liang",
+      "Shiguo Wang",
+      "Meng Xie",
+      "Zeyu Ye",
+      "Jinheng Zhang",
+      "Xianlong Wang",
+      "Ziqi Zhou",
+      "Hangtao Zhang"
+    ],
+    "published": "2026-11-19",
+    "updated": "2026-11-19",
+    "abs_url": "https://arxiv.org/abs/2611.25435"
+  },
+  "2611.26557": {
+    "id": "2611.26557",
+    "title": "MM-SystemOneBias: Evaluating Bias in Multimodal Jev-Style System One Decision Models",
+    "authors": [
+      "Jinzhe Li",
+      "Qi Wang",
+      "Dandan Guo",
+      "Li Liu",
+      "Yuan Wu",
+      "Yi Chang"
+    ],
+    "published": "2026-11-19",
+    "updated": "2026-11-22",
+    "abs_url": "https://arxiv.org/abs/2611.26557"
+  },
+  "2611.28535": {
+    "id": "2611.28535",
+    "title": "Where the Image Sits: Vision-Text Order Bias in Jev",
+    "authors": [
+      "Youzhi Zhang"
+    ],
+    "published": "2026-11-21",
+    "updated": "2026-11-21",
+    "abs_url": "https://arxiv.org/abs/2611.28535"
+  },
+  "2611.28635": {
+    "id": "2611.28635",
+    "title": "LoopSeek: Decoupling System One Search from System Two Answering for Long Video Understanding",
+    "authors": [
+      "Chengzhong Wang",
+      "Lang Lin",
+      "Xinyang Liu",
+      "YueQin Yin",
+      "Mingyuan Zhou",
+      "Shengwei An"
+    ],
+    "published": "2026-11-21",
+    "updated": "2026-11-26",
+    "abs_url": "https://arxiv.org/abs/2611.28635"
+  },
+  "2611.28766": {
+    "id": "2611.28766",
+    "title": "JevNavAgent: A Single-Forward Visual Navigation Agent with Trajectory-Level RL for Gigapixel Pathology",
+    "authors": [
+      "Yonghuang Wu",
+      "Zhenyang Liang",
+      "Pengfei Wang",
+      "Yize Ma",
+      "Guoqing Wu",
+      "Jinhua Yu"
+    ],
+    "published": "2026-11-21",
+    "updated": "2026-11-21",
+    "abs_url": "https://arxiv.org/abs/2611.28766"
+  },
+  "2611.28924": {
+    "id": "2611.28924",
+    "title": "OmniDecisionBench: Evaluating and Benchmarking the Multimodal Jev-Style System One Decision Models",
+    "authors": [
+      "Tianxiang Gao",
+      "Jinzhe Li",
+      "Yue Zhou",
+      "Dandan Guo",
+      "Qi Wang",
+      "Diana Inkpen",
+      "Yuan Wu",
+      "Yi Chang"
+    ],
+    "published": "2026-11-21",
+    "updated": "2026-11-21",
+    "abs_url": "https://arxiv.org/abs/2611.28924"
+  },
+  "2611.29773": {
+    "id": "2611.29773",
+    "title": "S1Arena-MM: Which Multimodal Decisions Can Be Left to System 1?",
+    "authors": [
+      "Lang Lin",
+      "Tianyu Chen",
+      "Yi Gu",
+      "Yang Zhao",
+      "Xinran Song",
+      "Xinyang Liu",
+      "Jianpeng Cheng",
+      "Mingyuan Zhou"
+    ],
+    "published": "2026-11-22",
+    "updated": "2026-11-22",
+    "abs_url": "https://arxiv.org/abs/2611.29773"
+  },
+  "2611.30096": {
+    "id": "2611.30096",
+    "title": "When \"A or B\" Is Less Likely than A: Coherent Probabilities for Vision Decision Models",
+    "authors": [
+      "Seongrae Noh",
+      "SeongEun Hong",
+      "HyeongYeop Kang"
+    ],
+    "published": "2026-11-23",
+    "updated": "2026-11-23",
+    "abs_url": "https://arxiv.org/abs/2611.30096"
+  },
+  "2611.33368": {
+    "id": "2611.33368",
+    "title": "Searching Ultra-Long Videos with Decision Models",
+    "authors": [
+      "Ce Zhang",
+      "Baiqi Li",
+      "Seongsu Ha",
+      "Gedas Bertasius"
+    ],
+    "published": "2026-11-24",
+    "updated": "2026-11-24",
+    "abs_url": "https://arxiv.org/abs/2611.33368"
+  },
+  "2611.35786": {
+    "id": "2611.35786",
+    "title": "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
+    "authors": [
+      "Shuai Dong",
+      "Ziyue Wang",
+      "Ji Zhao",
+      "Yongfu Zhu",
+      "Wenzheng Chang",
+      "Caoyuan Ma",
+      "Haiyuan Wan",
+      "Taiqiang Wu",
+      "Xuehui Wang",
+      "Kanghui Tian",
+      "Xiangnan Wu",
+      "Congcong Wang",
+      "Kaiwen Tuo",
+      "Hongrui Wu",
+      "Siyuan Wang",
+      "Wenqi Shao",
+      "Zhongyu Wei",
+      "Jiaqi Wang"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "abs_url": "https://arxiv.org/abs/2611.35786"
+  },
+  "2611.37375": {
+    "id": "2611.37375",
+    "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+    "authors": [
+      "LightDecision-1 Team",
+      ":",
+      "Junhao Shen",
+      "Mingqi Gao",
+      "Zishan Xu",
+      "Enjun Du",
+      "Zirong Chen",
+      "Xinye Li",
+      "Jinyang Huang",
+      "Zhanqiu Zhang",
+      "Yiwen Guo",
+      "Hong Cheng"
+    ],
+    "published": "2026-11-27",
+    "updated": "2026-11-27",
+    "abs_url": "https://arxiv.org/abs/2611.37375"
+  },
+  "2611.37999": {
+    "id": "2611.37999",
+    "title": "Option Order and Labels in Jev-Style Visual Decisions: What Training-Free Debiasing Transfers from Text to Vision",
+    "authors": [
+      "Youzhi Zhang"
+    ],
+    "published": "2026-11-21",
+    "updated": "2026-11-21",
+    "abs_url": "https://arxiv.org/abs/2611.37999"
+  },
+  "2611.38857": {
+    "id": "2611.38857",
+    "title": "BeliefNav: Deferred-Commitment Beliefs with a Structured Decision Model for Recoverable Vision-and-Language Navigation",
+    "authors": [
+      "Shenyan Guo",
+      "Yuming Huang",
+      "Yu Zhang"
+    ],
+    "published": "2026-11-28",
+    "updated": "2026-11-28",
+    "abs_url": "https://arxiv.org/abs/2611.38857"
+  },
+  "2611.38866": {
+    "id": "2611.38866",
+    "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+    "authors": [
+      "Geewook Kim"
+    ],
+    "published": "2026-11-28",
+    "updated": "2026-11-28",
+    "abs_url": "https://arxiv.org/abs/2611.38866"
+  },
+  "2611.39947": {
+    "id": "2611.39947",
+    "title": "Clone-Invariant Choice Heads: Eliminating Option-Splitting Bias in Single-Pass Typed Decision Models",
+    "authors": [
+      "Farjan Ahmmed",
+      "Izaz Ahmmed Tuhin"
+    ],
+    "published": "2026-11-29",
+    "updated": "2026-11-29",
+    "abs_url": "https://arxiv.org/abs/2611.39947"
+  },
+  "2611.40165": {
+    "id": "2611.40165",
+    "title": "ArtiFix: Localizing and Repairing Artifacts in AI-Generated Videos",
+    "authors": [
+      "Henry Kam",
+      "Jenna Kang",
+      "Niall L. Williams",
+      "Sai Qian Zhang",
+      "Qi Sun"
+    ],
+    "published": "2026-11-29",
+    "updated": "2026-11-29",
+    "abs_url": "https://arxiv.org/abs/2611.40165"
+  },
+  "2611.40528": {
+    "id": "2611.40528",
+    "title": "Typed Decision Probabilities Can Fail Silently",
+    "authors": [
+      "Junwei Yao",
+      "Yongxi Zhou",
+      "Wenbo Ye",
+      "Yanxian Chen",
+      "Jianan Liu",
+      "Zike Yang"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "abs_url": "https://arxiv.org/abs/2611.40528"
+  },
+  "2611.41318": {
+    "id": "2611.41318",
+    "title": "ForensicJev: Adapting Jev-style decision models for image forgery detection and source attribution",
+    "authors": [
+      "Yaqi Li",
+      "Yabin Wang",
+      "Xiaopeng Hong"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "abs_url": "https://arxiv.org/abs/2611.41318"
+  },
+  "2611.41675": {
+    "id": "2611.41675",
+    "title": "HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?",
+    "authors": [
+      "Dengzhe Hou"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "abs_url": "https://arxiv.org/abs/2611.41675"
+  },
+  "2612.00235": {
+    "id": "2612.00235",
+    "title": "Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage",
+    "authors": [
+      "Nikhilesh Narkhede"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "abs_url": "https://arxiv.org/abs/2612.00235"
+  },
+  "2612.03252": {
+    "id": "2612.03252",
+    "title": "Beyond Decodability: Visual-JEV for Auditing Frozen Multimodal Decisions",
+    "authors": [
+      "Zhijie Zhu",
+      "Youshan Zhang"
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "abs_url": "https://arxiv.org/abs/2612.03252"
+  }
+}
